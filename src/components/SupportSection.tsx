@@ -62,14 +62,14 @@ export function SupportSection() {
                 <Mail className="w-4 h-4 text-[#0F4C81] shrink-0 mt-1" aria-hidden="true" />
                 <div>
                   <p className="font-semibold text-[#111317]">Email Support Desk</p>
-                  <p className="text-[#5C6370]">support@sophisticatedlegacy.com</p>
+                  <p className="text-[#5C6370]">info@slelectronics.co.za</p>
                 </div>
               </div>
               <div className="flex items-start gap-3">
                 <Phone className="w-4 h-4 text-[#0F4C81] shrink-0 mt-1" aria-hidden="true" />
                 <div>
                   <p className="font-semibold text-[#111317]">Telephone Assistance</p>
-                  <p className="font-mono text-[#5C6370]">+27 10 500 4820</p>
+                  <p className="font-mono text-[#5C6370]">+27 68 143 9775 / </p>
                 </div>
               </div>
               <div className="flex items-start gap-3">
