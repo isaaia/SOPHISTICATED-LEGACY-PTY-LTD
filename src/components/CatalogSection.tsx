@@ -232,7 +232,7 @@ export function CatalogSection({
                     {/* Aligned Baseline Price + Action */}
                     <div className="mt-auto pt-4 border-t border-[#ECEEF1] flex items-center justify-between gap-3">
                       <span className="font-mono text-base font-medium text-[#111317] tabular-nums">
-                        ${product.price.toLocaleString('en-US', { minimumFractionDigits: 2 })}
+                        R{product.price.toLocaleString('en-US', { minimumFractionDigits: 2 })}
                       </span>
 
                       <div className="flex items-center gap-2 shrink-0">

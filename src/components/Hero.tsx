@@ -48,7 +48,7 @@ export function Hero({ onBrowseCatalog, onContactSupport }: HeroProps) {
 
           {/* Right Column: Studio Showcase Photography */}
           <div className="lg:col-span-7 flex">
-            <div className="w-full rounded-lg overflow-hidden bg-[#ECEEF1] border border-[#E2E5E9] aspect-[16/9] lg:aspect-auto lg:min-h-[420px]">
+            <div className="w-full rounded-lg overflow-hidden bg-[#ECEEF1] border border-[#E2E5E9] aspect-video lg:aspect-auto lg:min-h-105">
               {!heroImgFailed ? (
                 <img
                   src={HERO_IMAGE_URL}
@@ -87,7 +87,7 @@ export function Hero({ onBrowseCatalog, onContactSupport }: HeroProps) {
             <div>
               <h2 className="text-sm font-semibold text-[#111317]">Insured Courier Dispatch</h2>
               <p className="text-xs text-[#5C6370] mt-0.5">
-                Complimentary standard shipping on orders above $250.
+                Complimentary standard shipping on orders above R250.
               </p>
             </div>
           </div>

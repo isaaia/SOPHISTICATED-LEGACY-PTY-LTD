@@ -74,7 +74,7 @@ export function CartDrawer({
             <p className="text-xs text-[#4A505C] mb-2">
               {remainingForFreeShipping === 0
                 ? 'Complimentary insured courier shipping unlocked.'
-                : `Add $${remainingForFreeShipping.toLocaleString('en-US', {
+                : `Add R${remainingForFreeShipping.toLocaleString('en-ZA', {
                     minimumFractionDigits: 2,
                   })} more for complimentary insured shipping.`}
             </p>
@@ -158,8 +158,8 @@ export function CartDrawer({
                     </div>
 
                     <span className="font-mono text-sm font-medium text-[#111317] tabular-nums">
-                      $
-                      {(item.unitPrice * item.quantity).toLocaleString('en-US', {
+                      R
+                      {(item.unitPrice * item.quantity).toLocaleString('en-ZA', {
                         minimumFractionDigits: 2,
                       })}
                     </span>
@@ -176,7 +176,7 @@ export function CartDrawer({
             <div className="flex items-center justify-between text-sm">
               <span className="text-[#4A505C]">Subtotal</span>
               <span className="font-mono text-base font-semibold text-[#111317] tabular-nums">
-                ${subtotal.toLocaleString('en-US', { minimumFractionDigits: 2 })}
+                R{subtotal.toLocaleString('en-ZA', { minimumFractionDigits: 2 })}
               </span>
             </div>
             <p className="text-xs text-[#5C6370]">

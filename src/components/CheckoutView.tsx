@@ -216,7 +216,7 @@ export function CheckoutView({
                     <p className="text-xs text-[#5C6370]">{item.variantLabel}</p>
                   </div>
                   <span className="font-mono font-medium text-[#111317] tabular-nums">
-                    $
+                    R
                     {(item.unitPrice * item.quantity).toLocaleString('en-US', {
                       minimumFractionDigits: 2,
                     })}
@@ -229,14 +229,14 @@ export function CheckoutView({
               <div className="flex justify-between text-[#4A505C]">
                 <span>Subtotal</span>
                 <span className="font-mono tabular-nums">
-                  ${confirmedReceipt.subtotal.toLocaleString('en-US', { minimumFractionDigits: 2 })}
+                  R{confirmedReceipt.subtotal.toLocaleString('en-US', { minimumFractionDigits: 2 })}
                 </span>
               </div>
               {confirmedReceipt.discount > 0 && (
                 <div className="flex justify-between text-[#0E7C5B]">
                   <span>Discount (LEGACY10)</span>
                   <span className="font-mono tabular-nums">
-                    -${confirmedReceipt.discount.toLocaleString('en-US', { minimumFractionDigits: 2 })}
+                    -R{confirmedReceipt.discount.toLocaleString('en-US', { minimumFractionDigits: 2 })}
                   </span>
                 </div>
               )}
@@ -245,19 +245,19 @@ export function CheckoutView({
                 <span className="font-mono tabular-nums">
                   {confirmedReceipt.shippingCost === 0
                     ? 'Complimentary'
-                    : `$${confirmedReceipt.shippingCost.toFixed(2)}`}
+                    : `R${confirmedReceipt.shippingCost.toFixed(2)}`}
                 </span>
               </div>
               <div className="flex justify-between text-[#4A505C]">
                 <span>Estimated Tax (8%)</span>
                 <span className="font-mono tabular-nums">
-                  ${confirmedReceipt.tax.toLocaleString('en-US', { minimumFractionDigits: 2 })}
+                  R{confirmedReceipt.tax.toLocaleString('en-US', { minimumFractionDigits: 2 })}
                 </span>
               </div>
               <div className="flex justify-between pt-3 border-t border-[#E2E5E9] font-semibold text-base text-[#111317]">
                 <span>Total Paid</span>
                 <span className="font-mono tabular-nums">
-                  ${confirmedReceipt.total.toLocaleString('en-US', { minimumFractionDigits: 2 })}
+                  R{confirmedReceipt.total.toLocaleString('en-US', { minimumFractionDigits: 2 })}
                 </span>
               </div>
             </div>
@@ -516,7 +516,7 @@ export function CheckoutView({
                   <div className="flex items-center justify-between gap-2">
                     <span className="text-sm font-semibold text-[#111317]">Standard Courier</span>
                     <span className="font-mono text-xs font-medium text-[#111317] tabular-nums">
-                      {standardCost === 0 ? 'Free' : `$${standardCost.toFixed(2)}`}
+                      {standardCost === 0 ? 'Free' : `R${standardCost.toFixed(2)}`}
                     </span>
                   </div>
                   <p className="text-xs text-[#5C6370] mt-1">
@@ -536,7 +536,7 @@ export function CheckoutView({
                   <div className="flex items-center justify-between gap-2">
                     <span className="text-sm font-semibold text-[#111317]">Express Air</span>
                     <span className="font-mono text-xs font-medium text-[#111317] tabular-nums">
-                      $35.00
+                      R35.00
                     </span>
                   </div>
                   <p className="text-xs text-[#5C6370] mt-1">
@@ -678,7 +678,7 @@ export function CheckoutView({
                   <p>
                     Pay the exact total of{' '}
                     <span className="font-mono font-semibold text-[#111317]">
-                      ${total.toLocaleString('en-US', { minimumFractionDigits: 2 })}
+                      R{total.toLocaleString('en-US', { minimumFractionDigits: 2 })}
                     </span>{' '}
                     upon inspection at your delivery address.
                   </p>
@@ -713,7 +713,7 @@ export function CheckoutView({
                     </p>
                   </div>
                   <span className="font-mono text-sm font-medium text-[#111317] tabular-nums shrink-0">
-                    $
+                    R
                     {(item.unitPrice * item.quantity).toLocaleString('en-US', {
                       minimumFractionDigits: 2,
                     })}
@@ -757,33 +757,33 @@ export function CheckoutView({
               <div className="flex justify-between text-[#4A505C]">
                 <span>Subtotal</span>
                 <span className="font-mono tabular-nums">
-                  ${subtotal.toLocaleString('en-US', { minimumFractionDigits: 2 })}
+                  R{subtotal.toLocaleString('en-US', { minimumFractionDigits: 2 })}
                 </span>
               </div>
               {discount > 0 && (
                 <div className="flex justify-between text-[#0E7C5B]">
                   <span>Discount (10%)</span>
                   <span className="font-mono tabular-nums">
-                    -${discount.toLocaleString('en-US', { minimumFractionDigits: 2 })}
+                    -R{discount.toLocaleString('en-US', { minimumFractionDigits: 2 })}
                   </span>
                 </div>
               )}
               <div className="flex justify-between text-[#4A505C]">
                 <span>Insured Shipping</span>
                 <span className="font-mono tabular-nums">
-                  {shippingCost === 0 ? 'Complimentary' : `$${shippingCost.toFixed(2)}`}
+                  {shippingCost === 0 ? 'Complimentary' : `R${shippingCost.toFixed(2)}`}
                 </span>
               </div>
               <div className="flex justify-between text-[#4A505C]">
                 <span>Estimated Tax (8%)</span>
                 <span className="font-mono tabular-nums">
-                  ${tax.toLocaleString('en-US', { minimumFractionDigits: 2 })}
+                  R{tax.toLocaleString('en-US', { minimumFractionDigits: 2 })}
                 </span>
               </div>
               <div className="flex justify-between pt-3 border-t border-[#E2E5E9] text-base font-bold text-[#111317]">
                 <span>Total Due</span>
                 <span className="font-mono tabular-nums">
-                  ${total.toLocaleString('en-US', { minimumFractionDigits: 2 })}
+                  R{total.toLocaleString('en-US', { minimumFractionDigits: 2 })}
                 </span>
               </div>
             </div>
@@ -794,7 +794,7 @@ export function CheckoutView({
             >
               <ShieldCheck className="w-4 h-4" aria-hidden="true" />
               <span>
-                Place Secure Order · $
+                Place Secure Order · R
                 {total.toLocaleString('en-US', { minimumFractionDigits: 2 })}
               </span>
             </button>

@@ -107,7 +107,7 @@ export function ProductDetailModal({
               {product.name}
             </h2>
             <p className="font-mono text-xl font-medium text-[#111317] tabular-nums mt-2">
-              ${unitPrice.toLocaleString('en-US', { minimumFractionDigits: 2 })}
+              R{unitPrice.toLocaleString('en-US', { minimumFractionDigits: 2 })}
             </p>
             <p className="text-sm leading-relaxed text-[#4A505C] mt-4">
               {product.description}
@@ -135,7 +135,7 @@ export function ProductDetailModal({
                     >
                       <span>{variant.label}</span>
                       <span className="font-mono tabular-nums">
-                        ${variantPrice.toLocaleString('en-US', { minimumFractionDigits: 2 })}
+                        R{variantPrice.toLocaleString('en-US', { minimumFractionDigits: 2 })}
                       </span>
                     </button>
                   );
@@ -183,7 +183,7 @@ export function ProductDetailModal({
                   </>
                 ) : (
                   <span>
-                    Add to Bag · $
+                    Add to Bag · R
                     {(unitPrice * quantity).toLocaleString('en-US', {
                       minimumFractionDigits: 2,
                     })}
